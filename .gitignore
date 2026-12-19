@@ -1,0 +1,5 @@
+*.exe
+tracker.exe
+*.out
+.idea/
+.vscode/
